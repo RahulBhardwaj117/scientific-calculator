@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Scientific Calculator</title>
+    <link rel="stylesheet" href="sciCalc.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="calculator">
+        <div class="display-container">
+            <div class="mode-indicator">
+                <span id="deg-rad-indicator">RAD</span>
+            </div>
+            <input type="text" id="display" readonly placeholder="0">
+        </div>
+        <div class="buttons">
+            <button class="btn-func" id="btn-second">2<sup>nd</sup></button>
+            <button class="btn-func" data-value="PI">π</button>
+            <button class="btn-func" data-value="E">e</button>
+            <button class="btn-operator" data-value="C">C</button>
+            <button class="btn-operator" data-value="DEL">⌫</button>
+
+            <button class="btn-func" data-value="^2" data-shift-value="^3">
+                <span class="primary">x²</span><span class="secondary">x³</span>
+            </button>
+            <button class="btn-func" data-value="RECIPROCAL">
+                <span class="primary">1/x</span><span class="secondary"></span>
+            </button>
+            <button class="btn-func" data-value="(">(</button>
+            <button class="btn-func" data-value=")">)</button>
+            <button class="btn-func" data-value="FACTORIAL">
+                <span class="primary">n!</span><span class="secondary"></span>
+            </button>
+            
+            <button class="btn-func" data-value="SQRT" data-shift-value="CBRT">
+                <span class="primary">√</span><span class="secondary">∛</span>
+            </button>
+            <button class="btn-func" data-value="POWER" data-shift-value="">
+                <span class="primary">xʸ</span><span class="secondary"></span>
+            </button>
+            <button class="btn-number" data-value="7">7</button>
+            <button class="btn-number" data-value="8">8</button>
+            <button class="btn-number" data-value="9">9</button>
+            
+            <button class="btn-func" data-value="LOG10" data-shift-value="10^">
+                <span class="primary">log</span><span class="secondary">10ˣ</span>
+            </button>
+            <button class="btn-operator" data-value="/">÷</button>
+            <button class="btn-number" data-value="4">4</button>
+            <button class="btn-number" data-value="5">5</button>
+            <button class="btn-number" data-value="6">6</button>
+
+            <button class="btn-func" data-value="LN" data-shift-value="EXP">
+                <span class="primary">ln</span><span class="secondary">eˣ</span>
+            </button>
+            <button class="btn-operator" data-value="*">×</button>
+            <button class="btn-number" data-value="1">1</button>
+            <button class="btn-number" data-value="2">2</button>
+            <button class="btn-number" data-value="3">3</button>
+
+            <button class="btn-func" id="btn-deg-rad">RAD</button>
+            <button class="btn-operator" data-value="-">−</button>
+            <button class="btn-number" data-value="0">0</button>
+            <button class="btn-number" data-value=".">.</button>
+            <button class="btn-operator" data-value="+">+</button>
+
+            <button class="btn-func" data-value="SIN" data-shift-value="ASIN">
+                 <span class="primary">sin</span><span class="secondary">sin⁻¹</span>
+            </button>
+            <button class="btn-func" data-value="COS" data-shift-value="ACOS">
+                 <span class="primary">cos</span><span class="secondary">cos⁻¹</span>
+            </button>
+            <button class="btn-func" data-value="TAN" data-shift-value="ATAN">
+                 <span class="primary">tan</span><span class="secondary">tan⁻¹</span>
+            </button>
+            <button class="btn-equal" data-value="=">=</button>
+        </div>
+    </div>
+    <script src="sciCalc.js"></script>
+</body>
+</html>
